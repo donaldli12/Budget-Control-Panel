@@ -1,0 +1,23 @@
+{
+  "province": "河南省",
+  "version": "2025.Q1",
+  "standard": "GB/T50500-2024",
+  "policy_ref": "豫建科〔2025〕173号",
+  "cities": [
+    {"name": "郑州", "index": 1.0},
+    {"name": "洛阳", "index": 0.98},
+    {"name": "开封", "index": 0.97},
+    {"name": "安阳", "index": 0.95},
+    {"name": "新乡", "index": 0.96}
+  ],
+  "quota_libraries": [
+    "HA01-31-2016",
+    "HA01-31-2021"
+  ],
+  "fee_structure": {
+    "labor_insurance_merge_factor": 1.045,
+    "mech_insurance_merge_factor": 1.02,
+    "safety_measure_rate": 0.025,
+    "vat_rate": 0.09
+  }
+}
